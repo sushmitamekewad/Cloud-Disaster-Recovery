@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Student Database",
+        "data": "Student records and academic information"
+    },
+    {
+        "id": 2,
+        "name": "Student Database",
+        "data": "Student records and academic information"
+    },
+    {
+        "id": 3,
+        "name": "Employee Database",
+        "data": "Employee details and payroll information"
+    }
+]
